@@ -45,7 +45,7 @@ More: [how it works](docs/how-it-works.md)
   <tr>
     <td align="center"><img src="screenshots/04-team.png" width="220"><br><sub>Team</sub></td>
     <td align="center"><img src="screenshots/05-services.png" width="220"><br><sub>Services & prices</sub></td>
-    <td align="center"><sub>🔒<br>The remaining sections<br>are available<br>in the live product only</sub></td>
+    <td align="center"><img src="assets/icons/more.svg" width="28"><br><sub>The remaining sections<br>are available<br>in the live product only</sub></td>
   </tr>
 </table>
 
@@ -55,12 +55,12 @@ More: [how it works](docs/how-it-works.md)
 
 | | |
 |---|---|
-| 📅 **Bookings** | Day-by-day calendar per barber, walk-in bookings, reschedule, cancel |
-| 💈 **Team** | Hire and dismiss staff, roles: owner, admin, barber |
-| ✂️ **Services** | Catalogue with photos, prices and duration |
-| 🔔 **Notifications** | For clients and barbers, straight in Telegram |
-| 🔒 **And more** | Several more sections for running the shop — in the live product |
-| 🌐 **Languages** | Uzbek (Latin and Cyrillic) and Russian |
+| <img src="assets/icons/bookings.svg" width="18" align="top">&nbsp;**Bookings** | Day-by-day calendar per barber, walk-in bookings, reschedule, cancel |
+| <img src="assets/icons/team.svg" width="18" align="top">&nbsp;**Team** | Hire and dismiss staff, roles: owner, admin, barber |
+| <img src="assets/icons/services.svg" width="18" align="top">&nbsp;**Services** | Catalogue with photos, prices and duration |
+| <img src="assets/icons/notifications.svg" width="18" align="top">&nbsp;**Notifications** | For clients and barbers, straight in Telegram |
+| <img src="assets/icons/more.svg" width="18" align="top">&nbsp;**And more** | Several more sections for running the shop — in the live product |
+| <img src="assets/icons/languages.svg" width="18" align="top">&nbsp;**Languages** | Uzbek (Latin and Cyrillic) and Russian |
 
 ## Tech
 
