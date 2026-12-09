@@ -4,65 +4,65 @@
 
 <h1 align="center">Chair</h1>
 
-<p align="center"><b>Платформа для барбершопов прямо в Telegram</b><br>
-Клиенты записываются в пару нажатий, а барберы и шеф ведут весь салон с телефона.</p>
+<p align="center"><b>A barbershop platform that lives inside Telegram</b><br>
+Clients book in a couple of taps. Barbers and owners run the whole shop from their phone.</p>
 
 ---
 
-## Что это
+## What it is
 
-Chair — система для барбершопов из двух частей:
+Chair is a two-sided system for barbershops:
 
-- **Для клиентов** — Telegram-бот салона с приложением записи. Клиент выбирает мастера, услугу и свободное время. Бот присылает подтверждение и сообщает, когда мастер освободился.
-- **Для сотрудников** — кабинет **Chair** в Telegram: записи, команда, услуги и ещё несколько разделов для управления салоном. Каждый сотрудник видит то, что положено его роли.
+- **For clients** — the shop's own Telegram bot with a booking app. Pick a barber, a service and a free slot. The bot confirms the booking and lets the client know when their barber is ready.
+- **For staff** — the **Chair** workspace inside Telegram: bookings, team, services and a few more sections for running the shop. Everyone sees exactly what their role allows.
 
-Ставить приложения не нужно: всё открывается внутри Telegram, на телефоне и на компьютере.
+Nothing to install: it all opens right inside Telegram, on phone and desktop.
 
-Одна платформа обслуживает много барбершопов. Каждый салон видит только свои данные.
+One platform serves many barbershops, and each shop sees only its own data.
 
-## Как это устроено
+## How it fits together
 
 ```mermaid
 flowchart LR
-    C([Клиент]) --> CB[Бот салона<br/>и приложение записи]
-    CB --> P[(Платформа Chair)]
-    S([Барберы и шеф]) --> CH[Кабинет Chair<br/>в Telegram]
+    C([Client]) --> CB[Shop bot<br/>& booking app]
+    CB --> P[(Chair platform)]
+    S([Barbers & owner]) --> CH[Chair workspace<br/>in Telegram]
     CH --> P
-    P -- «Вы записаны»,<br/>«Мастер свободен» --> C
-    P -- «Новая запись»,<br/>«Клиент пришёл?» --> S
+    P -- "Booking confirmed,<br/>Your barber is ready" --> C
+    P -- "New booking,<br/>Did the client arrive?" --> S
 ```
 
-Подробнее: [как это работает](docs/how-it-works.md)
+More: [how it works](docs/how-it-works.md)
 
-## Экраны кабинета Chair
+## Inside the Chair workspace
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/01-bookings.png" width="220"><br><sub>Записи на день</sub></td>
-    <td align="center"><img src="screenshots/02-month-calendar.png" width="220"><br><sub>Выбор любого дня</sub></td>
-    <td align="center"><img src="screenshots/03-booking-card.png" width="220"><br><sub>Карточка записи</sub></td>
+    <td align="center"><img src="screenshots/01-bookings.png" width="220"><br><sub>Today's bookings</sub></td>
+    <td align="center"><img src="screenshots/02-month-calendar.png" width="220"><br><sub>Jump to any day</sub></td>
+    <td align="center"><img src="screenshots/03-booking-card.png" width="220"><br><sub>Booking details</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/04-team.png" width="220"><br><sub>Команда</sub></td>
-    <td align="center"><img src="screenshots/05-services.png" width="220"><br><sub>Услуги и цены</sub></td>
-    <td align="center"><sub>🔒<br>Остальные разделы<br>показываются<br>только в рабочей версии</sub></td>
+    <td align="center"><img src="screenshots/04-team.png" width="220"><br><sub>Team</sub></td>
+    <td align="center"><img src="screenshots/05-services.png" width="220"><br><sub>Services & prices</sub></td>
+    <td align="center"><sub>🔒<br>The remaining sections<br>are available<br>in the live product only</sub></td>
   </tr>
 </table>
 
-<sub>На скриншотах демонстрационные данные.</sub>
+<sub>Screenshots show demo data.</sub>
 
-## Коротко о возможностях
+## Highlights
 
 | | |
 |---|---|
-| 📅 **Записи** | Календарь по дням и мастерам, запись клиента вручную, перенос, отмена |
-| 💈 **Команда** | Найм и увольнение, роли: шеф, администратор, барбер |
-| ✂️ **Услуги** | Каталог с фото, ценами и длительностью |
-| 🔔 **Уведомления** | Клиенту и мастеру — прямо в Telegram |
-| 🔒 **И не только** | Ещё несколько разделов для управления салоном — в рабочей версии |
-| 🌐 **Языки** | Русский и узбекский (латиница и кириллица) |
+| 📅 **Bookings** | Day-by-day calendar per barber, walk-in bookings, reschedule, cancel |
+| 💈 **Team** | Hire and dismiss staff, roles: owner, admin, barber |
+| ✂️ **Services** | Catalogue with photos, prices and duration |
+| 🔔 **Notifications** | For clients and barbers, straight in Telegram |
+| 🔒 **And more** | Several more sections for running the shop — in the live product |
+| 🌐 **Languages** | Uzbek (Latin and Cyrillic) and Russian |
 
-## Технологии
+## Tech
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -70,10 +70,10 @@ flowchart LR
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Telegram](https://img.shields.io/badge/Telegram_Mini_App-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 
-## Статус
+## Status
 
-Платформа работает в реальном барбершопе и развивается.
+Chair is live in a real barbershop and under active development.
 
 > [!NOTE]
-> **Исходный код закрыт.** Рабочий проект хранится в приватном репозитории: это коммерческая разработка, и её код составляет коммерческую тайну.
-> Здесь — только описание, схемы и скриншоты, без единой строчки кода.
+> **The source code is closed.** The production project is kept in a private repository: it is a commercial product, and its code is a trade secret.
+> This repository contains only a description, a diagram and screenshots — not a single line of code.

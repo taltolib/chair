@@ -1,37 +1,37 @@
-# Как это работает
+# How it works
 
-[← назад](../README.md)
+[← back](../README.md)
 
-## Путь одной записи
+## The life of a booking
 
 ```mermaid
 sequenceDiagram
     autonumber
-    actor К as Клиент
-    participant Б as Бот салона
-    participant П as Платформа Chair
-    actor М as Барбер
-    К->>Б: Открывает приложение записи
-    Б->>П: Мастер, услуга, время
-    П-->>К: «Вы записаны»
-    П-->>М: «Новая запись»
-    Note over П: Наступило время записи
-    П-->>К: «Мастер свободен и ждёт вас»
-    Note over П: Через 15 минут
-    П-->>М: «Клиент пришёл?»
-    М->>П: Пришёл / Не пришёл
+    actor C as Client
+    participant B as Shop bot
+    participant P as Chair platform
+    actor M as Barber
+    C->>B: Opens the booking app
+    B->>P: Barber, service, time
+    P-->>C: "Booking confirmed"
+    P-->>M: "New booking"
+    Note over P: Appointment time arrives
+    P-->>C: "Your barber is ready for you"
+    Note over P: 15 minutes later
+    P-->>M: "Did the client arrive?"
+    M->>P: Arrived / No-show
 ```
 
-## Две стороны одной системы
+## Two sides of one system
 
-**Клиентская сторона.** У каждого салона свой бот с его названием и логотипом. Клиент общается только с ботом салона и не видит платформу.
+**The client side.** Every shop has its own bot with its own name and logo. Clients only ever talk to their shop's bot and never see the platform behind it.
 
-**Кабинет Chair.** Один бот для сотрудников всех салонов. Сотрудник выбирает свой барбершоп, входит, и дальше кабинет открывается сразу.
+**The Chair workspace.** One bot for the staff of every shop. A staff member picks their barbershop, signs in once, and from then on the workspace opens straight away.
 
-## Роли и доступ
+## Roles and access
 
-| Роль | Что видит |
+| Role | Sees |
 |---|---|
-| Барбер | Свои записи |
-| Администратор | Весь салон, но без изменения команды и цен |
-| Шеф | Всё, включая найм и цены |
+| Barber | Their own bookings |
+| Admin | The whole shop, without changing the team or prices |
+| Owner | Everything, including hiring and prices |
